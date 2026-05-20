@@ -1,0 +1,41 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.cart-container{
+    border: 3px solid black;
+    border-radius: 10px;
+    height: 75vh;
+    margin: 30px ;
+}
+#NoItem{
+    justify-self: center;
+    align-self: center;
+    font-size: 30px;
+    margin-top: 35vh;
+}
+h2{
+    align-self: center;
+    justify-self: center;
+}
+hr{
+    border: 3px solid black;
+    border-style: double;
+}
+#afterHr{
+    display: inline-block;
+    height: 100px;
+    padding:20px,0px,15px; 
+}
+.cart {
+    margin-top: 20px;
+}
+.cart-item {
+    margin: 5px 0;
+}
+#cartItems{
+    margin: 50px 50px 0 50px;
+}
+.cart p{
+    margin: 50px 50px 50px 50px;
+}

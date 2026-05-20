@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Go Green - an Online Nursery</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+<header>
+    <div class="header-1">
+        <div class="box1">
+        </div>
+        <div class="box2">
+            <p>Deliver to</p>
+            <span><p>India</p></span>
+        </div>
+        <div class="box3">    
+            <input  type="search" name="search" placeholder="What are you looking for ?" class="search-inp" id="searchInput" list="product">  
+            <datalist id="product">
+                    <option value="seeds"></option>
+                    <option value="plants"></option>
+                    <option value="pots"></option>
+                    <option value="fertilizers"></option>
+                    <option value="flower plants"></option>
+            </datalist>
+            <button class="search-icon" onclick="search()">
+                <i class="fa-solid fa-magnifying-glass" ></i>
+            </button>
+        </div>
+        <div class="box4">
+        </div>
+        <div class="box5">
+            <a href="http://localhost/login/index.php"><p>Sign up/login</p></a>            
+        </div>
+        
+        <div class="box6">
+                <span class="na2" onclick="goToCart()"><p>My Orders</p></span>
+        </div>
+        <div class="box7">
+                <div class="cart-icon">
+                    <i class="fa-solid fa-cart-shopping" onclick="goToCart()"></i>
+                </div>
+                <span class="na3" onclick="goToCart()"><p>Cart</p></span> 
+        </div>
+        <button id="darkmode">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+    </div>
+    <hr>
+    <div class="panel">
+        <div class="pan">
+            <div class="icon">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <span>
+                <select class="pan" id="sel">
+                    <option>All</option>
+                    <option>Flower Plant</option>
+                    <option>Plants</option>
+                    <option>Seeds</option>
+                    <option>Planters</option>
+                    <option>Soil & fertilizers</option>
+                </select>
+            </span>
+        </div>
+        <div class="pan2">
+            <P>Today's Deals</P>
+        </div>
+        <div class="pan3">
+            <P>Customer Services</P>
+        </div>
+        <div class="pan4">
+            <P>Registry</P>
+        </div>
+        <div class="pan5">
+            <p>Gift Cards</p>
+        </div>
+        <div class="pan6">
+            <P>Sell</P>
+        </div>   
+    </div>
+</header> 
+<div class="hero"></div> 
+<div class="line">
+    <div class="message">
+        <p>Happiness is availing great offers on Go Green App!</p>
+    </div>
+</div>
+<div class="body">
+    <div class="gap"></div>
+<!-- changes for product desitination -->
+<div class="stylebox1">
+    <a href="product1.html">
+        <div class="product" data-name="Grow flower through seeds - kids learning garden pack">
+        </div>
+        <div class="stybox1">
+        </div>
+        <div class="table1">
+            <span class="tex1"><P>₹759</P></span>
+        </div>
+        <div class="semo">Grow flower through seeds-kids learning garden pack</div>
+    </a>
+    <div class="button">
+        <button class="butn1" onclick="addToCart('Best Flowering Bulbs', 659)">Add to cart</button>
+    </div>
+</div>
+
+<div class="stylebox2">
+    <a href="product2.html">
+        <div class="product" data-name="Graceful Gladiolus - Garden Pack">
+        </div>
+        <div class="stybox2">
+        </div>
+        <div class="table2">
+            <span class="tex2"><P>₹799</P></span>   
+        </div>
+        <div class="semo">Graceful Gladiolus - Garden Pack 
+        </div>
+    </a>
+    <div class="button">
+        <button class="butn1" onclick="Addcart()">Add to cart</button>
+    </div>
+</div>
+
+<div class="stylebox3">
+    <a href="product3.html">
+        <div class="stybox3">
+        </div>
+        <div class="table3">
+            <span class="tex3"><P>₹199</P></span>   
+        </div>
+        <div class="semo">Gardening Made Easy with Nutritius Microgreen Gardening Kit
+        </div>
+    </a>
+    <div class="button">
+        <button class="butn1" onclick="Addcart()">Add to cart</button>
+    </div>
+</div>
+
+<div class="stylebox4">
+    <a href="product4.html">
+        <div class="stybox4">
+        </div>
+        <div class="table4">
+            <span class="tex4"><P>₹259</P></span>       
+        </div>
+        <div class="semo">Gardening Made Easy with Microgreen Grow Mat Gardening Kit
+        </div>
+    </a>
+    <div class="button">
+        <button class="butn1" onclick="Addcart()">Add to cart</button>
+    </div>
+</div>
+
+<div class="stylebox5">
+    <a href="product5.html">
+        <div class="stybox5">
+        </div>
+        <div class="table5">
+            <span class="tex5">Bonsai Plants - Upto 25% Off</span>
+        </div>
+    </a>    
+</div>
+            
+<div class="stylebox6">
+    <a  href="product6.html">
+        <div class="stybox6">
+        </div>
+        <div class="table6">
+            <span class="tex6">Ceramic Planters - Starting ₹299</span>              
+        </div>   
+    </a>                                 
+</div>
+                    
+<div class="stylebox7">
+    <a href="product7.html">
+        <div class="stybox7">
+        </div>
+        <div class="table7">
+            <span class="tex7" value="plants"><P>Kokedama- Starting ₹249</P></span>                       
+        </div> 
+    </a>                       
+</div>
+
+<div class="stylebox8">
+    <a href="product8.html">
+        <div class="stybox8">
+        </div>
+        <div class="table8">
+            <span class="tex8"><P>Month Wise Gardening - Upto 65% Off</P></span>
+        </div>  
+    </a>                        
+</div>
+
+<div class="stylebox9">
+    <a href="product9.html">
+        <div class="stybox9">
+        </div>
+        <div class="table9">
+            <span class="tex9"><P>₹659</P></span>       
+        </div>
+        <div class="semo">Best Flowering Bulbs- Garden pack
+        </div>
+    </a>
+    <div class="button">
+        <button class="butn1" onclick="Addcart()">Add to cart</button>
+    </div>
+</div>
+
+<div class="stylebox10">
+    <a href="product10.html">
+        <div class="stybox10">
+        </div>
+        <div class="table10">
+            <span class="tex10"><P>₹250</P></span>           
+        </div>
+        <div class="semo">Year Ronds Vinca Seeds-Garden Pack        
+        </div>
+    </a>
+    <div class="button">
+        <button class="butn1" onclick="Addcart()">Add to cart</button>
+    </div>
+</div>
+
+<div class="stylebox11">
+    <a href="product11.html">
+        <div class="stybox11">
+        </div>
+        <div class="table11">
+            <span class="tex11"><P>₹1,459</P></span>               
+        </div>
+        <div class="semo">5 Best Fragrant Plants
+        </div>
+    </a>
+    <div class="button">
+        <button class="butn1" onclick="Addcart()">Add to cart</button>
+    </div>
+</div>
+
+<div class="stylebox12">
+    <a href="product12.html">
+        <div class="stybox12">
+        </div>
+        <div class="table12">
+            <span class="tex12"><P>₹659</P></span>                   
+        </div>
+        <div class="semo">Gardening Made Easy with Microgreen  Tray and Grow Mats
+        </div>
+    </a>      
+    <div class="button">
+        <button class="butn1" onclick="Addcart()">Add to cart</button>
+    </div>              
+</div>
+  
+<footer>
+    <div class="footer1">
+        <p onclick="BackToTop()">Back to top</p>
+    </div>
+    <div class="footer2">
+        <div class="list1">
+            <span><p>Gardening Knowledge</p></span>
+            <ul class="head1">
+                <li>Blogs>Plant Talk</li>
+                <li>Blogs>Kitchen Gardening</li>
+                <li>Blogs>Top 10 Plant</li>
+                <li>Sustainable Living</li>
+                <li>blog.nurserylive.com</li>
+                <li>wiki.nurserylive.com</li>
+            </ul>
+        </div>
+        <div class="list2">
+            <span><p>Useful Links</p></span>
+            <ul class="head2">
+                <li>Track Order</li>
+                <li>Orders</li>
+                <li>FAQ'S</li>
+                <li>Offers</li>
+                <li>Rewards</li>
+                <li>Affiliate</li>
+                <li>Corporate</li> 
+            </ul>
+        </div>
+        <div class="list3">
+            <span><p>About</p></span>
+            <ul class="head3">
+                <li>About Go Green </li>
+                <li>Contact us</li>
+                <li>Privacy Policy</li>
+                <li>Refund Policy</li>
+                <li>Shipping Policy</li>
+                <li>Terms of Service</li>
+                <li>jobs</li> 
+            </ul>
+        </div>  
+    </div>
+    <hr class="litag">
+    <div class="contact">
+        <div class="logoamz">
+        </div>
+        <div class="selectpan">
+            <div class="but1">
+                <i class="fa-solid fa-globe"></i>
+                <select class="butlen">
+                    <option>English</option>
+                </select>
+           
+            </div>
+            <div>
+                <select class="but2">
+                    <option>India</option>
+                </select>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <div class="morinf">
+        <h3>Go Green - Online Nursery: Largest Garden Store in India</h3>                             
+        <div class="parag">                    
+            <p>Gardening: Trending in Gardening,Plants' Packs by Features,Top plants' packs,Miniature Gardens & Kits,Plants' Packs by Location,Plants' Packs by Occasions,Plants' Packs by Season,</P>
+            <P>Plants: Trending Plants,Plants by Type,Plants by Features Uses,Plants by Season,Plants by Location,Foliage Plants,Flowering Plants,Plants by Color,</P>
+            <p>Seeds: Trending Seeds,Vegetable/Herb Seeds,Flower Seeds,Tree and Forestry Seeds,Other Seeds,Rainy Sowing Seeds,Seeds to Sow in All Seasons,Easy to grow Seeds,Seeds by Name,Seeds by Feature & Uses,Seeds by Cuisines,Seeds by Flower Color,</p>
+            <p>Planters: Trending Planters,Planter Accessories,Planters by Type,Planters by Size,Planters by Material,Planters by Color,Planters by Shape,Planters by Finish,Planters by Location,</p>
+            <p>Soil & Fertilizer: Best Seller Soil and Fertilizer,Soil and Fertilizers' Packs,Organic Fertilizer,Potting Soil,Cocopeat,Soil Additives,</p>
+        </div>
+    </div>
+</footer>
+</body>
+<script src="gogreen.js"></script>
+<script src="cart.js"></script>
+</html>
